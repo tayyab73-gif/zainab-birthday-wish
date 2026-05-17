@@ -1,0 +1,737 @@
+/* ==========================================================================
+   PREMIUM AESTHETIC STYLING — FOR ZAINAB SAEED
+   Theme: Midnight Luxe (Deep Charcoal & Charcoal Navy with Rose Gold/Warm Glow)
+   ========================================================================== */
+
+:root {
+    --bg-dark: #0a0b0d;
+    --bg-card: rgba(20, 22, 26, 0.65);
+    --border-color: rgba(255, 255, 255, 0.08);
+    --accent-glow: rgba(212, 163, 89, 0.15);
+    --accent-color: #d4a359; /* Rich Premium Muted Gold */
+    --accent-hover: #f1c27d;
+    --text-primary: #f3f4f6;
+    --text-muted: #9ca3af;
+    --ff-serif: 'Cinzel', Georgia, serif;
+    --ff-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --transition-smooth: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+    font-family: var(--ff-sans);
+    overflow-x: hidden;
+    line-height: 1.6;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.center {
+    text-align: center;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* ==========================================================================
+   1. PRELOADER & INTERACTIVE GATEWAY
+   ========================================================================== */
+.preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #050607;
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    transition: transform 1.2s cubic-bezier(0.76, 0, 0.24, 1), opacity 1s ease;
+}
+
+.preloader-content {
+    max-width: 550px;
+    z-index: 2;
+}
+
+.preloader-subtitle {
+    font-size: 11px;
+    letter-spacing: 5px;
+    color: var(--accent-color);
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.preloader-title {
+    font-family: var(--ff-serif);
+    font-size: 42px;
+    font-weight: 400;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #ffffff 30%, #a1a1a1 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.divider {
+    width: 40px;
+    height: 1px;
+    background-color: var(--accent-color);
+    margin: 0 auto 25px;
+}
+
+.preloader-prompt {
+    font-size: 14px;
+    color: var(--text-muted);
+    margin-bottom: 35px;
+    font-weight: 300;
+}
+
+.cta-button {
+    background: transparent;
+    border: 1px solid var(--accent-color);
+    color: var(--text-primary);
+    padding: 14px 32px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: var(--transition-smooth);
+    border-radius: 2px;
+}
+
+.cta-button:hover {
+    background: var(--accent-color);
+    color: #000;
+    box-shadow: 0 0 25px rgba(212, 163, 89, 0.4);
+}
+
+.icon-right {
+    margin-left: 10px;
+    transition: transform 0.3s ease;
+}
+
+.cta-button:hover .icon-right {
+    transform: translateX(5px);
+}
+
+.ambient-glow {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, var(--accent-glow) 0%, rgba(0,0,0,0) 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* ==========================================================================
+   2. HERO SECTION
+   ========================================================================== */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 24px;
+    background: radial-gradient(circle at center, #121418 0%, #0a0b0d 100%);
+}
+
+.hero-container {
+    max-width: 800px;
+    text-align: center;
+    z-index: 5;
+}
+
+.hero-tag {
+    font-size: 12px;
+    letter-spacing: 6px;
+    color: var(--accent-color);
+    display: block;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.hero-title {
+    font-family: var(--ff-serif);
+    font-size: 64px;
+    line-height: 1.15;
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.hero-title .highlight {
+    font-style: italic;
+    color: var(--accent-color);
+    background: linear-gradient(120deg, var(--accent-color), var(--accent-hover));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero-lead {
+    font-size: 16px;
+    color: var(--text-muted);
+    max-width: 600px;
+    margin: 0 auto 40px;
+    font-weight: 300;
+}
+
+/* Scroll Down Indicator */
+.scroll-indicator {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.scroll-text {
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    opacity: 0.7;
+}
+
+.scroll-line {
+    width: 1px;
+    height: 60px;
+    background: linear-gradient(to bottom, var(--accent-color), transparent);
+    position: relative;
+    overflow: hidden;
+}
+
+.scroll-line::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 20px;
+    background: #fff;
+    animation: scroll-anim 2s infinite cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes scroll-anim {
+    0% { transform: translateY(-20px); opacity: 0; }
+    50% { opacity: 1; }
+    100% { transform: translateY(60px); opacity: 0; }
+}
+
+/* Audio Control Float Button */
+.audio-control {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: rgba(20, 22, 26, 0.8);
+    border: 1px solid var(--border-color);
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    backdrop-filter: blur(10px);
+    transition: var(--transition-smooth);
+}
+
+.audio-control:hover {
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+}
+
+/* ==========================================================================
+   COMMON SECTIONS & GLOBAL HEADER STYLES
+   ========================================================================== */
+.section {
+    padding: 120px 0;
+    position: relative;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.section-header {
+    margin-bottom: 80px;
+    max-width: 600px;
+}
+
+.section-header.center {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-number {
+    font-family: var(--ff-serif);
+    font-size: 14px;
+    color: var(--accent-color);
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.section-title {
+    font-family: var(--ff-serif);
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    font-size: 14px;
+    color: var(--text-muted);
+    font-weight: 300;
+}
+
+/* ==========================================================================
+   3. MEMORY TIMELINE SECTION (SCROLL ANIMATED)
+   ========================================================================== */
+.timeline-section {
+    background-color: #0c0e12;
+}
+
+.timeline-container {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.timeline-line {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: linear-gradient(to bottom, var(--border-color), var(--accent-color), var(--border-color));
+    transform: translateX(-50%);
+}
+
+.timeline-item {
+    position: relative;
+    width: 50%;
+    padding: 20px 40px;
+    box-sizing: border-box;
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 1s cubic-bezier(0.16, 1, 0.3, 1), transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.timeline-item.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.timeline-item.left {
+    left: 0;
+    text-align: right;
+}
+
+.timeline-item.right {
+    left: 50%;
+    text-align: left;
+}
+
+.timeline-dot {
+    position: absolute;
+    top: 35px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--bg-dark);
+    border: 2px solid var(--accent-color);
+    z-index: 10;
+}
+
+.timeline-item.left .timeline-dot {
+    right: -6px;
+}
+
+.timeline-item.right .timeline-dot {
+    left: -6px;
+}
+
+.timeline-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    padding: 30px;
+    border-radius: 4px;
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(12px);
+    transition: border-color 0.4s ease;
+}
+
+.timeline-card:hover {
+    border-color: rgba(212, 163, 89, 0.3);
+}
+
+.card-date {
+    font-size: 11px;
+    color: var(--accent-color);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    display: block;
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+.timeline-card h3 {
+    font-family: var(--ff-serif);
+    font-size: 20px;
+    font-weight: 400;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+.timeline-card p {
+    font-size: 13.5px;
+    color: var(--text-muted);
+    font-weight: 300;
+    line-height: 1.7;
+}
+
+/* Subtle card hover glow effect */
+.card-glow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at var(--x, 50%) var(--y, 50%), rgba(212,163,89,0.06) 0%, transparent 60%);
+    pointer-events: none;
+}
+
+/* ==========================================================================
+   4. WISHES BENTO GRID (WITH DYNAMIC 3D TILT HOVER EFFECTS)
+   ========================================================================== */
+.bento-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.bento-item {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    padding: 40px;
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(12px);
+    transform-style: preserve-3d;
+    transform: perspective(1000px);
+    transition: border-color 0.3s ease;
+}
+
+.bento-item:hover {
+    border-color: rgba(212, 163, 89, 0.4);
+}
+
+.bento-content {
+    transform: translateZ(30px); /* Pushes content forward for 3D depth effect */
+}
+
+.bento-item.large {
+    grid-column: span 2;
+}
+
+.bento-item.medium {
+    grid-column: span 1;
+}
+
+.bento-item.small {
+    grid-column: span 1;
+}
+
+.bento-icon {
+    font-size: 24px;
+    color: var(--accent-color);
+    margin-bottom: 25px;
+}
+
+.bento-item h3 {
+    font-family: var(--ff-serif);
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 15px;
+    letter-spacing: 0.5px;
+}
+
+.bento-item p {
+    font-size: 13.5px;
+    color: var(--text-muted);
+    font-weight: 300;
+    line-height: 1.7;
+}
+
+/* ==========================================================================
+   5. INTERACTIVE GIFT BOX REVEAL & LETTER MODAL
+   ========================================================================== */
+.gift-section {
+    background: linear-gradient(to bottom, #0a0b0d, #111317);
+}
+
+.gift-wrapper {
+    margin: 60px auto;
+    width: 150px;
+    height: 150px;
+    position: relative;
+    cursor: pointer;
+}
+
+/* Interactive Pure CSS Elegant Gift Box */
+.gift-box {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: transform 0.4s ease;
+}
+
+.gift-box:hover {
+    transform: scale(1.05) rotate(2deg);
+}
+
+.gift-lid {
+    position: absolute;
+    width: 160px;
+    height: 35px;
+    background: #1c1f24;
+    border: 1px solid var(--accent-color);
+    left: -5px;
+    top: 0;
+    z-index: 5;
+    border-radius: 2px;
+    transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.gift-body {
+    position: absolute;
+    width: 150px;
+    height: 115px;
+    background: #14161a;
+    border: 1px solid var(--border-color);
+    border-top: none;
+    bottom: 0;
+    z-index: 3;
+    border-radius: 0 0 2px 2px;
+}
+
+.gift-ribbon-v {
+    position: absolute;
+    width: 24px;
+    height: 100%;
+    background: var(--accent-color);
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 4;
+    box-shadow: 0 0 10px rgba(212, 163, 89, 0.3);
+}
+
+.gift-ribbon-h {
+    position: absolute;
+    width: 100%;
+    height: 24px;
+    background: var(--accent-color);
+    top: 60px;
+    z-index: 4;
+    box-shadow: 0 0 10px rgba(212, 163, 89, 0.3);
+}
+
+/* When gift is clicked/opened, lift the lid */
+.gift-box.opened .gift-lid {
+    transform: translateY(-40px) rotate(-12deg);
+    opacity: 0.5;
+}
+
+/* Premium Reveal Modal/Scroll Layer */
+.letter-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(5, 6, 7, 0.92);
+    backdrop-filter: blur(20px);
+    z-index: 2000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.letter-card {
+    background: #14161a;
+    border: 1px solid rgba(212, 163, 89, 0.25);
+    max-width: 600px;
+    width: 100%;
+    padding: 50px;
+    border-radius: 6px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    transform: scale(0.9);
+    opacity: 0;
+    transition: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    position: relative;
+    z-index: 5;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.letter-modal:not(.hidden) .letter-card {
+    transform: scale(1);
+    opacity: 1;
+}
+
+.letter-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.letter-stamp {
+    font-family: var(--ff-serif);
+    font-size: 12px;
+    border: 1px solid var(--accent-color);
+    color: var(--accent-color);
+    padding: 6px 12px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.letter-header h2 {
+    font-family: var(--ff-serif);
+    font-size: 26px;
+    font-weight: 400;
+    letter-spacing: 1px;
+}
+
+.letter-body {
+    font-size: 14px;
+    color: #d1d5db;
+    line-height: 1.8;
+    font-weight: 300;
+}
+
+.letter-body p {
+    margin-bottom: 20px;
+}
+
+.signature {
+    margin-top: 40px;
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.sig-name {
+    font-family: var(--ff-serif);
+    color: var(--accent-color);
+    font-size: 18px;
+    display: inline-block;
+    margin-top: 5px;
+}
+
+.close-btn {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-muted);
+    padding: 10px 20px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 20px;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.close-btn:hover {
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+}
+
+#confetti-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* ==========================================================================
+   FOOTER
+   ========================================================================== */
+.footer {
+    padding: 40px 24px;
+    text-align: center;
+    background-color: #050607;
+    border-top: 1px solid var(--border-color);
+}
+
+ 
+.footer p {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--accent-color); /* Is se text soft pink/gold rang me chamkega */
+    font-weight: 400;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN (MEDIA QUERIES)
+   ========================================================================== */
+@media (max-width: 900px) {
+    .bento-grid {
+        grid-template-columns: 1fr;
+    }
+    .bento-item.large, .bento-item.medium, .bento-item.small {
+        grid-column: span 1;
+    }
+    .timeline-line {
+        left: 30px;
+    }
+    .timeline-item {
+        width: 100%;
+        padding-left: 60px;
+        padding-right: 20px;
+        text-align: left !important;
+    }
+    .timeline-item.right {
+        left: 0;
+    }
+    .timeline-item.left .timeline-dot, .timeline-item.right .timeline-dot {
+        left: 24px;
+    }
+    .hero-title {
+        font-size: 42px;
+    }
+}
